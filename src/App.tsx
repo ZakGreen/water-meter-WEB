@@ -8,7 +8,7 @@ export default function App() {
     <div style={{ maxWidth: 1000, margin: "0 auto", padding: 16 }}>
       <header style={{ display: "flex", gap: 12, marginBottom: 16 }}>
         <Link to="/create">Добавить</Link>
-        <Link to="/readings">Список</Link>
+        <Link to="/readings">Журнал</Link>
       </header>
 
       <Routes>
