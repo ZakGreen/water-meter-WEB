@@ -1,3 +1,5 @@
+import { Link, Navigate, Route, Routes } from "react-router-dom";
+
 import CreateReadingPage from "./pages/CreateReadingPage.jsx";
 import ListReadingsPage from "./pages/ListReadingsPage.jsx";
 import ViewReadingPage from "./pages/ViewReadingPage.jsx";
@@ -8,7 +10,7 @@ export default function App() {
     <div style={{ maxWidth: 1000, margin: "0 auto", padding: 16 }}>
       <header style={{ display: "flex", gap: 12, marginBottom: 16 }}>
         <Link to="/create">Добавить</Link>
-        <Link to="/readings">Журнал</Link>
+        <Link to="/readings">Список показаний (журнал)</Link>
       </header>
 
       <Routes>
