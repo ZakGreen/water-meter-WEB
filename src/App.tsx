@@ -1,8 +1,7 @@
-import { Routes, Route, Link, Navigate } from "react-router-dom";
-import CreateReadingPage from "./pages/CreateReadingPage";
-import ListReadingsPage from "./pages/ListReadingsPage";
-import ViewReadingPage from "./pages/ViewReadingPage";
-import EditReadingPage from "./pages/EditReadingPage";
+import CreateReadingPage from "./pages/CreateReadingPage.jsx";
+import ListReadingsPage from "./pages/ListReadingsPage.jsx";
+import ViewReadingPage from "./pages/ViewReadingPage.jsx";
+import EditReadingPage from "./pages/EditReadingPage.jsx";
 
 export default function App() {
   return (
